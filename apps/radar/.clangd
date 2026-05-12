@@ -1,0 +1,18 @@
+CompileFlags:
+  CompilationDatabase: .pio/build/esp32dev
+  Add:
+    - -isystem
+    - esp-idf-sys-stub-include
+    - -I.
+    - -Ifirmware
+    - -Ifirmware/servo
+  Remove:
+    - -mlongcalls
+    - -fno-shrink-wrap
+    - -fstrict-volatile-bitfields
+    - -fno-tree-switch-conversion
+    - -fzero-init-padding-bits=all
+    - -fno-malloc-dce
+
+QueryDriver:
+  - .*/xtensa-esp32-elf-gcc$

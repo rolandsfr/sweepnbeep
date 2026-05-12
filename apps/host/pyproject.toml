@@ -1,0 +1,6 @@
+[project]
+name = "radar-host"
+version = "0.1.0"
+description = "Host-side processing for the ESP32 radar."
+requires-python = ">=3.11"
+dependencies = []
